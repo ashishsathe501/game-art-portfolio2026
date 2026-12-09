@@ -4,7 +4,7 @@
 .category-intro h1,.category-heading h1{font-size:clamp(2.4rem,5.2vw,5rem);letter-spacing:-.06em;margin-top:6px;line-height:1.03;text-wrap:balance}
 .category-intro .category-role{color:var(--muted);font-size:clamp(.83rem,1.1vw,1rem);padding-block-end:5px}
 .category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
-.category-cover{position:relative;display:block;isolation:isolate;overflow:hidden;aspect-ratio:2.05;min-height:198px;background:var(--panel);border:1px solid #ffffff20;border-radius:10px;scroll-margin-top:20px}
+.category-cover{position:relative;display:block;isolation:isolate;overflow:hidden;max-width:100%;aspect-ratio:2.05;min-height:198px;background:var(--panel);border:1px solid #ffffff20;border-radius:10px;scroll-margin-top:20px}
 .category-art{width:100%;height:100%;object-fit:cover;object-position:var(--cover-focus,center);transition:transform .35s ease}
 .category-cover::after{content:'';position:absolute;inset:37% 0 0;background:linear-gradient(0deg,#0b0a10f7,#0c0b11d6 29%,#0c0b1166 66%,transparent);pointer-events:none}
 .category-cover:hover .category-art,.category-cover:focus-visible .category-art{transform:scale(1.035)}
