@@ -1,0 +1,16 @@
+.guardian-page .bell-cover>img{object-position:68% 45%}
+.guardian-page .bell-titles h1{font-size:clamp(3.2rem,7.2vw,7.2rem)}
+.guardian-page .bell-cover::after{background:linear-gradient(180deg,#0b1013d4,transparent 22%,transparent 52%,#101515),linear-gradient(90deg,#0b1013b3,transparent 72%)}
+@media(max-width:750px){.guardian-page .bell-cover>img{object-position:76% 50%}.guardian-page .bell-cover::after{background:linear-gradient(180deg,#0b1013e0,transparent 23%,transparent 41%,#101515ad 66%,#101515 96%)}.guardian-page .bell-titles h1{font-size:clamp(2.5rem,10vw,4.65rem)}}
+.guardian-references{width:min(100%,540px);min-width:0;justify-self:end}
+.guardian-references h2{margin-bottom:16px;color:var(--ember)}
+.guardian-references figure{margin:0}
+@media(max-width:750px){.guardian-references{justify-self:start}}
+.guardian-references a{position:relative;display:block;overflow:hidden;border-radius:6px;background:var(--panel)}
+.guardian-references img{display:block;width:100%;height:auto}
+.guardian-references figcaption{font-size:.82rem;line-height:1.5}
+.guardian-references a:hover .zoom,.guardian-references a:focus-visible .zoom{background:var(--ember);color:var(--bg)}
+.guardian-references .guardian-kit{margin-top:22px}
+.guardian-cinematic{margin-top:clamp(22px,4vw,58px)}
+.guardian-cinematic h2{margin-bottom:12px;color:var(--ember)}
+.guardian-cinematic video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#0b1013}
