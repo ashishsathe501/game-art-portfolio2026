@@ -20,4 +20,5 @@
 .study-page.roblox-study main [data-gallery] img{height:100%;object-fit:cover;object-position:center 45%}
 .roblox-study main #studio-process [data-gallery] img{object-fit:contain;object-position:center}
 .roblox-study--starfall #environment-views figure:last-child img{object-position:center 30%}
+.study-page #fallen-reference img{width:100%;height:auto}
 .site-project-credit{padding:18px 0 25px;color:var(--muted);line-height:1.55}
