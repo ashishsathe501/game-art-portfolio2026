@@ -34,7 +34,8 @@
 .illustration-callout h2{font-size:clamp(1.25rem,2.2vw,2rem)}
 .illustration-callout .career-link{margin-top:0}
 @media(max-width:580px){.illustration-callout{display:block}}
-.open-roles{border-top:1px solid var(--line);padding-block:clamp(30px,4vw,60px)}
+.open-roles,.open-roles+.contact{border-top:1px solid var(--line);padding-block:clamp(30px,4vw,60px)}
+.open-roles .role-list,.open-roles+.contact .contact-info{margin-top:24px}
 .career-profile{border-top:1px solid var(--line);padding-block:clamp(34px,5.7vw,76px)}
 .career-profile p,.career-profile dd{max-width:65ch;line-height:1.6;text-wrap:pretty}
 .career-profile .career-location,.career-profile .career-date,.career-profile .career-note,.career-profile .career-org{color:var(--muted)}
