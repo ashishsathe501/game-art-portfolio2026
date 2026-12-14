@@ -52,7 +52,8 @@
 @media(max-width:580px){.career-roles li,.career-detail dl{grid-template-columns:1fr}.career-detail dl{row-gap:4px}.career-detail dd+dt{margin-top:7px}}
 @media(max-width:900px){.category-label .arrow-tile{width:38px;height:38px;font-size:1rem}}
 @media(max-width:640px){.category-intro{display:block}.category-intro .category-role{padding:0;margin-top:6px}.category-grid{grid-template-columns:minmax(0,1fr)}.category-cover{aspect-ratio:1.78;min-height:0}.category-label :is(h2,h3){font-size:clamp(1.52rem,6.2vw,2.66rem)}.category-label .arrow-tile{width:38px;height:38px}.category-intro h1{margin-top:4px}}
-@media(max-width:640px){#concept-art .category-art{height:auto;max-height:70%;object-fit:contain;object-position:top center}#concept-art::after{inset:55% 0 0}}
+.concept-cover-picture{display:block;width:100%;height:100%}
+@media(max-width:640px){#concept-art .category-art{object-position:center}#concept-art::after{inset:55% 0 0}}
 @media(prefers-reduced-motion:reduce){.category-art{transition:none}}
 .category-projects .roblox-projects .portfolio-card h3{font-size:clamp(1.45rem,2.8vw,2.85rem);margin-top:6px}
 .concept-group+.concept-group{margin-top:clamp(28px,5vw,66px)}.concept-group h2{font-size:clamp(1.5rem,3.1vw,2.75rem);margin-bottom:16px;padding-top:16px;border-top:1px solid var(--line)}.concept-group .portfolio-card h3{font-size:clamp(1.45rem,2.8vw,2.85rem);margin-top:6px;overflow-wrap:anywhere}
